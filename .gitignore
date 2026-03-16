@@ -1,0 +1,22 @@
+# secrets
+.env
+
+# database (SQLite)
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# logs
+*.log
